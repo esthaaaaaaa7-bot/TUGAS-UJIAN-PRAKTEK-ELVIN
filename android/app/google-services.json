@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1015223523606",
+    "project_id": "healthylifetracker-80658",
+    "storage_bucket": "healthylifetracker-80658.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1015223523606:android:7dedec5624c870276bd837",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJDQuA7tHQKUW1Oe2DZnFw_lSDvC8bbpk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
